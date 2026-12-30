@@ -30,5 +30,8 @@
 		"typescript": "^7.0.2",
 		"vite": "^8.0.14",
 		"wrangler": "^4.113.0"
+	},
+	"overrides": {
+		"ws": "8.23.4"
 	}
 }
